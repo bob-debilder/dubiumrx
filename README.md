@@ -1,4 +1,4 @@
-# Dubium Rx
+# DubiumRx
 
 Quarto website for https://dubiumrx.ca. This is an explicitly satirical project.
 

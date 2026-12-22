@@ -1,9 +1,9 @@
 ---
-pagetitle: "Dubium Rx™ | Fictional pharmaceutical communications"
+pagetitle: "DubiumRx™ | Fictional pharmaceutical communications"
 ---
 
 ::: {.masthead}
-# Dubium Rx™
+# DubiumRx™
 
 Battling conviction, one drip at a time.
 :::
@@ -24,5 +24,5 @@ Consult the Skepticillin™ and Rhizomide™ product information, packaging, and
 :::
 
 ::: {.satire-notice}
-**Satire.** Dubium Rx™ and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
+**Satire.** DubiumRx™ and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
 :::
