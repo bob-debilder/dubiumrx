@@ -1,0 +1,174 @@
+---
+format:
+  typst:
+    include-in-header:
+      text: |
+        #show heading: set text(hyphenate: false)
+        #show heading: set par(justify: false)
+    papersize: us-letter
+    margin:
+      x: 0.78in
+      y: 0.72in
+    fontsize: 10.5pt
+    mainfont: Libertinus Serif
+    toc: false
+---
+
+```{=typst}
+#set text(font: "Libertinus Serif", size: 11pt, fill: rgb("#203347"))
+#set par(justify: false, leading: 0.75em)
+#let navy = rgb("#153c61")
+#let blue = rgb("#2d668d")
+#let light = rgb("#eaf2f7")
+#let header(issue) = [
+  #text(fill: navy, size: 18pt, weight: "bold")[DUBIUM PHARMACEUTICALS™]
+  #h(1fr) #text(size: 9pt, fill: blue)[RHIZOMIDE™ / LAUNCH KIT]
+  #v(0.05in)
+  #line(length: 100%, stroke: 1.5pt + blue)
+  #v(0.12in)
+  #text(size: 9pt, fill: navy, weight: "bold")[#upper(issue)]
+  #v(0.12in)
+]
+#let safety = [
+  #v(0.14in)
+  #block(width: 100%, fill: light, inset: 10pt, radius: 2pt)[
+    #text(size: 9.3pt, weight: "bold", fill: navy)[FICTIONAL PRODUCT • SATIRE • NOT A MEDICATION]
+    #linebreak()
+    #text(size: 9pt)[No actual pharmaceutical substance, clinical study, or medicinal efficacy. Not medical advice. Not an offer for sale or administration.]
+  ]
+]
+#let footer(label) = [
+  #v(1fr)
+  #line(length: 100%, stroke: 0.65pt + blue)
+  #text(size: 9pt, fill: navy)[IN DUBIO, COGITA.] #h(1fr) #text(size: 9pt)[#label]
+]
+#header("Launch advertisement")
+#v(0.22in)
+#text(size: 27pt, weight: "bold", fill: navy)[Are your convictions deeply rooted?]
+#v(0.23in)
+#text(size: 44pt, weight: "bold", fill: blue)[Rhizomide™]
+#v(0.04in)
+#text(size: 16pt, style: "italic", fill: navy)[For the symptomatic relief of deeply rooted convictions.]
+#v(0.26in)
+#text(size: 14pt, weight: "bold")[Recognize the symptoms.]
+#v(0.08in)
+- Difficulty considering an alternative explanation.
+- An unusually enthusiastic defence of established classifications.
+- A tendency to mistake the root of an argument for its only possible point of origin.
+- Discomfort when two apparently unrelated topics intersect.
+#v(0.15in)
+#text(size: 14pt, weight: "bold")[Encourage intellectual branching.]
+Rhizomide™ is an imaginary, information-mediated intervention for premature interpretation. It is conceived to introduce a relevant alternative association without requiring the abandonment of an existing belief.
+#v(0.2in)
+#text(size: 15pt, style: "italic", fill: navy)[Consider the alternative. It might grow on you.]
+#v(0.08in)
+#text(size: 10pt)[No clinical evidence. No molecular formula. Considerable theoretical branching.]
+#safety
+#footer("ADVERTISEMENT / 1")
+#pagebreak()
+#header("Product packaging concepts")
+#text(size: 25pt, weight: "bold", fill: navy)[Conceptual carton artwork]
+#v(0.12in)
+#text(size: 11pt)[Illustrative design, not a manufacturing dieline. Rhizomide™ is non-material; no carton, substance, or pharmaceutical formulation exists.]
+#v(0.3in)
+#grid(columns: (1fr, 0.72fr), gutter: 12pt,
+  block(width: 100%, height: 4.35in, fill: light, stroke: 1pt + blue, inset: 15pt, radius: 2pt)[
+    #text(fill: navy, size: 11pt, weight: "bold")[DUBIUM PHARMACEUTICALS™]
+    #v(0.23in)
+    #text(fill: blue, size: 29pt, weight: "bold")[Rhizomide™]
+    #v(0.13in)
+    #text(size: 14pt, weight: "bold")[ASSOCIATIVE FORMULATION]
+    #v(0.09in)
+    #text(size: 13pt, style: "italic")[For the symptomatic relief of deeply rooted convictions.]
+    #v(0.25in)
+    #line(length: 100%, stroke: 1pt + blue)
+    #v(0.12in)
+    #text(size: 11pt)[Non-material. Literary use only.]
+    #v(0.07in)
+    #text(size: 10pt, weight: "bold", fill: navy)[FICTIONAL PRODUCT #linebreak() NOT FOR HUMAN OR ANIMAL USE]
+  ],
+  block(width: 100%, height: 4.35in, stroke: 1pt + blue, inset: 13pt, radius: 2pt)[
+    #text(size: 11pt, weight: "bold", fill: navy)[PRODUCT INFORMATION]
+    #v(0.14in)
+    #strong[Active principle:] Lateral association.
+    #v(0.1in)
+    #strong[Conceptual excipients:] Curiosity, methodological doubt, and intellectual humility.
+    #v(0.1in)
+    #strong[Storage:] Keep within reach of evidence. Protect from intellectual compartmentalization.
+    #v(0.19in)
+    #text(size: 10pt, weight: "bold")[LOT: NOT CONSTITUTED]
+    #linebreak()
+    #text(size: 10pt, weight: "bold")[EXP: SUBJECT TO REVISION]
+    #v(0.13in)
+    #text(size: 9pt)[No actual ingredients. No dosage or route of administration.]
+  ]
+)
+#v(0.2in)
+#text(size: 11pt, style: "italic", fill: navy)[A carton concept for a preparation that cannot be put into a carton.]
+#safety
+#footer("PACKAGING / 2")
+#pagebreak()
+#header("Patient information leaflet")
+#text(size: 25pt, weight: "bold", fill: navy)[Rhizomide™]
+#text(size: 12pt, style: "italic")[Read this leaflet carefully before rejecting its premise.]
+#v(0.18in)
+#grid(columns: (1fr, 1fr), gutter: 17pt,
+  [
+    #text(size: 12pt, weight: "bold", fill: navy)[1. What Rhizomide™ is]
+    A fictional epistemopharmaceutical intended to prompt consideration of alternative associations. It is not a drug and contains no actual pharmaceutical ingredients.
+    #v(0.12in)
+    #text(size: 12pt, weight: "bold", fill: navy)[2. Conceptual indications]
+    Persistent convictions, taxonomic rigidity, and an unwillingness to connect potentially relevant ideas across disciplinary boundaries. These are literary categories, not diagnoses.
+    #v(0.12in)
+    #text(size: 12pt, weight: "bold", fill: navy)[3. Contraindications]
+    Not appropriate where additional deliberation would delay necessary practical action.
+    #v(0.12in)
+    #text(size: 12pt, weight: "bold", fill: navy)[4. Directions for conceptual use]
+    Identify a belief. Consider a relevant but unexpected analogy or objection. Examine its evidentiary relevance. No substance should be ingested, dispensed, or administered.
+  ],
+  [
+    #text(size: 12pt, weight: "bold", fill: navy)[5. Imaginary adverse reactions]
+    Digression, unexpected associations, extended reading lists, and difficulty recalling the initial subject of a conversation. These are jokes, not observed adverse effects.
+    #v(0.12in)
+    #text(size: 12pt, weight: "bold", fill: navy)[6. Interactions]
+    Conceptual overlap with Skepticillin™ is possible. No biological interactions, synergy, or efficacy have been demonstrated.
+    #v(0.12in)
+    #text(size: 12pt, weight: "bold", fill: navy)[7. Special precautions]
+    Association is not causation. An increased number of questions does not necessarily indicate an improved inquiry. A well-supported belief need not be abandoned.
+    #v(0.12in)
+    #text(size: 12pt, weight: "bold", fill: navy)[8. Storage and disposal]
+    Store in an open mind. Keep relevant evidence; discard unhelpful associations responsibly.
+  ]
+)
+#v(0.15in)
+#text(size: 10pt, weight: "bold")[No pharmaceutical formulation, dosage, route, or treatment regimen exists.]
+#safety
+#footer("LEAFLET / 3")
+#pagebreak()
+#header("Research communication")
+#text(size: 25pt, weight: "bold", fill: navy)[The RHIZOMATIC research programme]
+#v(0.08in)
+#text(size: 12pt, style: "italic")[A conceptual report from Occam's Café Laboratory, Division of Experimental Epistemopharmacology.]
+#v(0.2in)
+#text(size: 14pt, weight: "bold", fill: navy)[Research question]
+Can a relevant alternative association make a conviction available for examination without necessarily displacing it?
+#v(0.12in)
+#text(size: 14pt, weight: "bold", fill: navy)[Proposed analytical framework]
+Rhizomes, neurons, mycorrhizal networks, and conversations supply distinct metaphors for the relationships among connected parts. The research paper introduces a fictional Conviction Receptor (CR-1) and a hypothetical Question Yield:
+#v(0.08in)
+#align(center)[#text(size: 13pt, weight: "bold")[Question Yield = distinct questions generated / questions adequately answered]]
+#v(0.08in)
+The measure is unvalidated and undefined when the denominator is zero. Generating more questions is not in itself evidence of improved judgement.
+#v(0.12in)
+#text(size: 14pt, weight: "bold", fill: navy)[Results]
+No participants, substances, experiments, observations, clinical data, or statistical findings exist. No therapeutic benefit or biological mechanism can be inferred.
+#v(0.12in)
+#text(size: 14pt, weight: "bold", fill: navy)[Companion research paper]
+Robbert de Bilder and Igor von Grindstein. _Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things._ 22 December 2026.
+#v(0.05in)
+#link("https://dubium.ca/rhizomide.html")[#text(fill: blue)[Read the satirical research paper at dubium.ca/rhizomide.html.]]
+#v(0.13in)
+#text(size: 11pt, style: "italic", fill: navy)[Having established that the problem has no single root, we are at last in a position to digress.]
+#safety
+#footer("RESEARCH COMMUNICATION / 4")
+```

@@ -1,0 +1,135 @@
+---
+title: "Rhizomide™"
+subtitle: "Product monograph"
+author: "Dubium Pharmaceuticals™ — Division of Experimental Epistemopharmacology"
+date: 2026-12-22
+date-format: "D MMMM YYYY"
+format-links:
+  - html
+  - text: PDF
+    href: rhizomide.pdf
+    icon: file-pdf
+    attr:
+      download: "rhizomide.pdf"
+      title: "Download PDF"
+format:
+  html:
+    toc: true
+  typst:
+    include-in-header:
+      text: |
+        #show heading: set text(hyphenate: false)
+        #show heading: set par(justify: false)
+    papersize: us-letter
+    margin:
+      x: 0.85in
+      y: 0.8in
+    fontsize: 11pt
+    mainfont: Libertinus Serif
+    toc: false
+---
+
+::: {.satire-notice}
+**Fictional product · Scientific and philosophical satire · Not a medication**
+:::
+
+*For the symptomatic relief of deeply rooted convictions.*
+
+Rhizomide™ is an entirely imaginary conceptual preparation. It contains no pharmaceutical substance, has no physiological mechanism of action, and is not intended for ingestion, dispensing, prescription, or administration to humans, animals, or plants. No clinical trials have taken place. This document is a parody of a product monograph, not medical advice or regulatory documentation.
+
+## 1. Product identity
+
+| Field | Conceptual specification |
+|:--|:--|
+| Product name | Rhizomide™ |
+| Therapeutic class (fictional) | Associative epistemopharmaceutical |
+| Hypothetical active principle | Lateral association |
+| Conceptual excipients | Curiosity; methodological doubt; intellectual humility |
+| Formulation | Non-material; literary |
+| Manufacturer | Dubium Pharmaceuticals™ (fictional) |
+| Status | Accepted for publication; fictional product |
+
+## 2. Conceptual indications
+
+Rhizomide™ is proposed for literary discussion of convictions that have acquired an unusually vertical organization: a single explanatory root, an extensive hierarchy of supporting premises, and an apparent inability to establish contact with plausible alternatives.
+
+Putative indications include taxonomic rigidity, premature closure of an inquiry, and the habitual rejection of associations between apparently unrelated subjects. These are fictional diagnostic terms, not recognised medical conditions.
+
+Where an existing conclusion is strongly supported, the proposed conceptual intervention does not require its abandonment. Rhizomide™ is intended to make a conclusion available for examination, not to determine the outcome.
+
+## 3. Hypothetical mechanism of action
+
+In the conceptual model developed in the companion Dubium™ research paper, an established proposition is figuratively attached to the fictional Conviction Receptor (CR-1). Rhizomide™ is imagined to introduce an alternative association at the site of premature interpretation. No such receptor, binding event, molecular structure, or biochemical mechanism has been established.
+
+The original proposition need not be displaced. It is sufficient that a competing interpretation becomes available for a meaningful comparison.
+
+The distinction from Skepticillin™ is principally rhetorical: Skepticillin™ addresses premature closure broadly, whereas Rhizomide™ exploits associative branching when an inquiry has become excessively hierarchical. No comparative or combined efficacy has been demonstrated. Indeed, neither preparation exists.
+
+## 4. Directions for conceptual use
+
+Rhizomide™ is administered only in the literary sense: by considering a relevant but unexpected question, analogy, or objection. For example:
+
+- Identify the conclusion currently under consideration.
+- Ask whether an apparently unrelated perspective reveals an unstated assumption.
+- Examine the relevance of the new association rather than merely admiring its novelty.
+- Retain, revise, or reject the original conclusion in the light of the available evidence.
+
+There is no medicinal dosage, route, schedule, duration of treatment, or physical formulation. Do not administer or ingest a substance.
+
+## 5. Contraindications and special precautions
+
+The preparation is not appropriate where the delay associated with additional inquiry would be disproportionate to its expected benefit, particularly where timely practical action is required.
+
+Do not confuse complexity with explanatory power, association with causation, or the production of questions with the acquisition of knowledge. The mere absence of a satisfactory explanation does not establish the validity of an unusual one.
+
+Do not discontinue warranted confidence merely for the purpose of satisfying a fictional therapeutic endpoint. An appropriately supported conclusion may be retained.
+
+## 6. Imaginary adverse reactions
+
+In the context of the satire, possible outcomes include digression, an enlarged literature search, the unexpected relevance of coffee-making apparatus, temporary dissatisfaction with established taxonomies, and difficulty identifying the original subject of a conversation.
+
+The investigators cannot establish the frequencies, severity, or causal relationship of any conceptual reaction. No adverse-event observations exist.
+
+In particular, the emergence of additional unresolved questions should not be represented as proof of improved judgement.
+
+## 7. Interactions
+
+A conceptual interaction with Skepticillin™ is plausible within the fictional portfolio, but neither synergy nor antagonism has been established. No drug–drug interactions are claimed.
+
+Caffeine has been discussed because of its proximity to the originating conversation at Occam's Café Laboratory. Its relationship to the proposed conceptual intervention is untested. The presence of coffee in the laboratory is not evidence of a pharmacological interaction.
+
+## 8. Clinical evidence and pharmacokinetics
+
+No clinical studies, biological observations, experimental treatments, or pharmacokinetic measurements have been made. There are no data to support efficacy or safety claims. The proposed mechanisms and the Question Yield described in the research paper serve as satirical explanatory devices.
+
+No estimates of absorption, distribution, metabolism, elimination, half-life, dose-response relationship, or therapeutic index can be supplied. Most of these quantities would require the existence of a substance, which remains the principal obstacle to their estimation.
+
+## 9. Storage and disposal
+
+Store in an open mind. Protect from excessive intellectual compartmentalization. Keep within reach of relevant evidence.
+
+**Lot:** Not constituted.
+
+**Expiry:** Subject to revision.
+
+Discard unhelpful associations responsibly; retain those that survive examination. No physical product or container requires disposal.
+
+## 10. Related publication
+
+Robbert de Bilder and Igor von Grindstein. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium™ research paper. [Read at Dubium Research™](https://dubium.ca/rhizomide.html).
+
+This monograph summarizes the fictional product described in the companion satire. It does not add clinical or biological claims.
+
+---
+
+**DUBIUM PHARMACEUTICALS™**
+
+*In Dubio, Cogita.*
+
+**RHIZOMIDE™**
+
+For the symptomatic relief of deeply rooted convictions.
+
+*Consider the alternative. It might grow on you.*
+
+**Fictional product · Parody · Not a medication**

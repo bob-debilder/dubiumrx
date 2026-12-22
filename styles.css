@@ -29,3 +29,28 @@ a { text-underline-offset: .18em; }
 .navbar-brand { color: #215e8e !important; }
 .masthead { padding-left: 1.5rem; border-top-width: 4px; background: linear-gradient(120deg,#edf5fc 0%,#fafcff 75%); }
 .masthead h1 { color: #215e8e; font-weight: 700; }
+
+/* Editorial house style: wrap titles and headings only between words. */
+h1, h2, h3, h4, h5, h6, .title, .subtitle {
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+/* Put the document's native format link above its table of contents. */
+#quarto-margin-sidebar nav[role="doc-toc"]:has(> .quarto-alternate-formats) {
+  display: flex;
+  flex-direction: column;
+}
+#quarto-margin-sidebar nav[role="doc-toc"] > .quarto-alternate-formats {
+  order: -1;
+  margin: 0 0 1rem;
+}
+.quarto-alternate-formats > h2 { display: none; }
+.quarto-alternate-formats > ul { margin: 0; padding: 0; }
+.quarto-alternate-formats a {
+  display: inline-flex;
+  gap: .4rem;
+  align-items: center;
+  font-weight: 600;
+}

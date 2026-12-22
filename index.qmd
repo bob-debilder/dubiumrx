@@ -1,28 +1,28 @@
 ---
-pagetitle: "Dubium Rx | Fictional pharmaceutical communications"
+pagetitle: "Dubium Rx™ | Fictional pharmaceutical communications"
 ---
 
 ::: {.masthead}
-# Dubium Rx
+# Dubium Rx™
 
 Battling conviction, one drip at a time.
 :::
 
-The fictional pharmaceutical counterpart to Dubium Research.
+The fictional pharmaceutical counterpart to Dubium Research™.
 
 ::: {.link-panel}
 ::: {}
 ## [Corporate communications](corporate.qmd)
 
-Read the original Skepticillin launch kit, Issue 002, and Grounds for Doubt.
+Read the original Skepticillin™ launch kit, Issue 002, and Grounds for Doubt™.
 :::
 ::: {}
 ## [Product monographs](monographs.qmd)
 
-Consult the Skepticillin product information and archived packaging and leaflets.
+Consult the Skepticillin™ and Rhizomide™ product information, packaging, and leaflets.
 :::
 :::
 
 ::: {.satire-notice}
-**Satire.** Dubium Rx and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
+**Satire.** Dubium Rx™ and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
 :::

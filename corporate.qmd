@@ -2,34 +2,40 @@
 title: "Corporate communications"
 ---
 
-## Dubium Pharmaceuticals
+## Dubium Pharmaceuticals™
 
 *In Dubio, Cogita.* — When in doubt, think.
 
-Dubium is a fictional pharmaceutical enterprise with a serious philosophical foundation: the relationship between belief, evidence, doubt and conviction.
+Dubium™ is a fictional pharmaceutical enterprise with a serious philosophical foundation: the relationship between belief, evidence, doubt, and conviction.
 
-> Dubium is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
+> Dubium™ is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
 
-## Dubium Bulletin
+## Dubium™ Bulletin
 
 The Bulletin is an irregular publication of satirical pharmaceutical announcements, philosophical observations, and occasional retractions.
 
 ### Skepticillin™ — Issue 002
 
-The approved second issue contains revised advertising, packaging concepts and a patient information leaflet.
+The approved second issue contains revised advertising, packaging concepts, and a patient information leaflet.
 
 [Read Issue 002 (PDF)](publications/Skepticillin_issue_002.pdf)
 
 ### Skepticillin™ — original launch kit
 
-The original launch kit contains the first advertising campaign, packaging concepts, a patient leaflet and the DUBIOUS-01 research bulletin.
+The original launch kit contains the first advertising campaign, packaging concepts, a patient leaflet, and the DUBIOUS-01 research bulletin.
 
 [Read the original launch kit (PDF)](publications/Skepticillin_launch_kit.pdf)
 
-### Grounds for Doubt
+### Rhizomide™ — product launch kit
 
-[Introducing Dubium — Grounds for Doubt](grounds-for-doubt.qmd), our coffee mug concepts.
+The accepted launch kit contains advertising, packaging concepts, a patient information leaflet, and a research communication.
+
+[Read the launch kit (PDF)](publications/Rhizomide_Launch_Kit.pdf) · [Read the product monograph](rhizomide.qmd)
+
+### Grounds for Doubt™
+
+[Introducing Dubium™ — Grounds for Doubt™](grounds-for-doubt.qmd), our coffee mug concepts.
 
 Our original Substack publication: [dubiumrx.substack.com](https://dubiumrx.substack.com).
 
-For mock research, including [the DUBIOUS-01 trial](https://dubium.ca/dubious-01.html), visit [Dubium Research](https://dubium.ca).
+For mock research, including [the DUBIOUS-01 trial](https://dubium.ca/dubious-01.html), visit [Dubium Research™](https://dubium.ca).

@@ -3,18 +3,22 @@ title: "Product monographs"
 ---
 
 ::: {.satire-notice}
-All products described here are fictional. None is a real medication, clinical treatment or offer for sale.
+All products described here are fictional. None is a real medication, clinical treatment, or offer for sale.
 :::
 
 ## [Skepticillin™](skepticillin.qmd)
 
 *For the relief of premature epistemic closure.*
 
-The flagship fictional product of Dubium Pharmaceuticals. Regular Strength, Extra Strength, and suppositories for particularly entrenched positions.
+The flagship fictional product of Dubium Pharmaceuticals™. Regular Strength, Extra Strength, and suppositories for particularly entrenched positions.
 
-- [Issue 002 — approved advertisement, packaging and patient information leaflet (PDF)](publications/Skepticillin_issue_002.pdf)
+- [Issue 002 — approved advertisement, packaging, and patient information leaflet (PDF)](publications/Skepticillin_issue_002.pdf)
 - [Original launch kit (PDF)](publications/Skepticillin_launch_kit.pdf)
 
-## Research pipeline
+## [Rhizomide™](rhizomide.qmd)
 
-Rhizomide — an entirely hypothetical epistemopharmaceutical described in the [provisional working paper on Dubium Research](https://dubium.ca/rhizomide.html). No product monograph has been approved.
+*For the symptomatic relief of deeply rooted convictions.*
+
+An entirely hypothetical associative epistemopharmaceutical. [Read the research paper](https://dubium.ca/rhizomide.html).
+
+- [Product launch kit (PDF)](publications/Rhizomide_Launch_Kit.pdf)
