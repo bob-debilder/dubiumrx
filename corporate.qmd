@@ -6,11 +6,11 @@ title: "Corporate communications"
 
 *In Dubio, Cogita.* — When in doubt, think.
 
-Dubium™ is a fictional pharmaceutical enterprise with a serious philosophical foundation: the relationship between belief, evidence, doubt, and conviction.
+Dubium Pharmaceuticals™ is a fictional pharmaceutical enterprise with a serious philosophical foundation: the relationship between belief, evidence, doubt, and conviction.
 
-> Dubium™ is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
+> Dubium Pharmaceuticals™ is not opposed to belief. It is opposed to the intellectual immunization of belief against evidence.
 
-## Dubium™ Bulletin
+## Dubium Bulletin
 
 The Bulletin is an irregular publication of satirical pharmaceutical announcements, philosophical observations, and occasional retractions.
 
@@ -34,8 +34,8 @@ The accepted launch kit contains advertising, packaging concepts, a patient info
 
 ### Grounds for Doubt™
 
-[Introducing Dubium™ — Grounds for Doubt™](grounds-for-doubt.qmd), our coffee mug concepts.
+[Introducing Dubium Pharmaceuticals™ — Grounds for Doubt™](grounds-for-doubt.qmd), our coffee mug concepts.
 
 Our original Substack publication: [dubiumrx.substack.com](https://dubiumrx.substack.com).
 
-For mock research, including [the DUBIOUS-01 trial](https://dubium.ca/dubious-01.html), visit [Dubium Research™](https://dubium.ca).
+For mock research, including [the DUBIOUS-01 trial](https://dubium.ca/dubious-01.html), visit [Dubium Research](https://dubium.ca).

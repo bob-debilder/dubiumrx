@@ -8,7 +8,7 @@ pagetitle: "Dubium Rx™ | Fictional pharmaceutical communications"
 Battling conviction, one drip at a time.
 :::
 
-The fictional pharmaceutical counterpart to Dubium Research™.
+The fictional pharmaceutical counterpart to Dubium Research.
 
 ::: {.link-panel}
 ::: {}

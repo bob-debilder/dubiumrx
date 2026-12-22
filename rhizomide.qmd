@@ -59,7 +59,7 @@ Where an existing conclusion is strongly supported, the proposed conceptual inte
 
 ## 3. Hypothetical mechanism of action
 
-In the conceptual model developed in the companion Dubium™ research paper, an established proposition is figuratively attached to the fictional Conviction Receptor (CR-1). Rhizomide™ is imagined to introduce an alternative association at the site of premature interpretation. No such receptor, binding event, molecular structure, or biochemical mechanism has been established.
+In the conceptual model developed in the companion Dubium research paper, an established proposition is figuratively attached to the fictional Conviction Receptor (CR-1). Rhizomide™ is imagined to introduce an alternative association at the site of premature interpretation. No such receptor, binding event, molecular structure, or biochemical mechanism has been established.
 
 The original proposition need not be displaced. It is sufficient that a competing interpretation becomes available for a meaningful comparison.
 
@@ -116,7 +116,7 @@ Discard unhelpful associations responsibly; retain those that survive examinatio
 
 ## 10. Related publication
 
-Robbert de Bilder and Igor von Grindstein. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium™ research paper. [Read at Dubium Research™](https://dubium.ca/rhizomide.html).
+Robbert de Bilder and Igor von Grindstein. 2026. *Rhizomatic and Neural Networks: Toward a Pharmacological Theory of Unrelated Things*. Dubium research paper. [Read at Dubium Research](https://dubium.ca/rhizomide.html).
 
 This monograph summarizes the fictional product described in the companion satire. It does not add clinical or biological claims.
 

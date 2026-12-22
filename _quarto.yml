@@ -19,7 +19,7 @@ website:
       - text: "Monographs"
         href: monographs.qmd
     right:
-      - text: "Dubium Research™"
+      - text: "Dubium Research"
         href: "https://dubium.ca"
   page-footer:
     left: "Fictional pharmaceutical communications • No real medicines or medical advice."
