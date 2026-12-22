@@ -1,6 +1,4 @@
 ---
-title: "Dubium Rx"
-title-block-style: none
 pagetitle: "Dubium Rx | Fictional pharmaceutical communications"
 ---
 
