@@ -14,12 +14,12 @@ The fictional pharmaceutical counterpart to Dubium Research.
 ::: {}
 ## [Corporate communications](corporate.qmd)
 
-Company announcements and fictional institutional communications.
+Read the original Skepticillin launch kit, Issue 002, and Grounds for Doubt.
 :::
 ::: {}
 ## [Product monographs](monographs.qmd)
 
-The archive of satirical pharmaceutical documentation.
+Consult the Skepticillin product information and archived packaging and leaflets.
 :::
 :::
 

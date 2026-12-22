@@ -1,0 +1,69 @@
+---
+title: "Skepticillin™"
+subtitle: "For the relief of premature epistemic closure"
+toc: true
+---
+
+::: {.satire-notice}
+**Fictional product / satire / not a medication.** There are no real pharmaceutical ingredients. Do not ingest any substance. This is not medical advice.
+:::
+
+*Clinically unproven. Philosophically promising.*
+
+## Formulations
+
+| Fictional formulation | Conceptual indication |
+|:--|:--|
+| Regular Strength | For everyday assumptions |
+| Extra Strength | For persistent convictions |
+| Suppositories | For particularly entrenched positions |
+
+**Active ingredient:** methodological doubt.
+
+**Excipients:** curiosity and intellectual humility.
+
+## Patient information leaflet
+
+*Read this leaflet carefully before forming an opinion. Retain it in case you change your mind.*
+
+### 1. What Skepticillin is
+
+A fictional therapeutic intended to interrupt premature closure of inquiry. It is not a drug and contains no actual pharmaceutical ingredients.
+
+### 2. Indications
+
+Premature epistemic closure, acute confirmation bias, unwarranted conviction, and difficulty saying “I do not know.”
+
+### 3. Contraindications
+
+Not intended for situations demanding immediate practical action, such as a fire alarm. Excessive deliberation may impair the ability to leave a burning building.
+
+### 4. Directions for conceptual use
+
+When a belief feels unquestionable, examine the evidence, seek an alternative explanation, and identify what would change your mind. Do not ingest any substance.
+
+### 5. Adverse reactions
+
+Curiosity, cognitive dissonance, intellectual humility, unexpected empathy, and occasional embarrassment. Friends may notice a reduction in unsolicited opinions.
+
+### 6. Interactions
+
+May interact with social media, political slogans, advertising, and philosophical literature. Concurrent exposure to Hofstadter may produce severe sock-monkey torsion.
+
+### 7. Special precautions
+
+Do not confuse scepticism with automatic disbelief. Doubt is an instrument of inquiry, not a substitute for a conclusion. Excessive deliberation may lead to indecision.
+
+### 8. Storage and disposal
+
+Store in an open mind. Protect from ideological rigidity. Discard obsolete conclusions responsibly; retain the evidence.
+
+## Documents
+
+- [Issue 002: advertisement, packaging artwork and leaflet (PDF)](publications/Skepticillin_issue_002.pdf)
+- [Original launch kit (PDF)](publications/Skepticillin_launch_kit.pdf)
+- [The DUBIOUS-01 research bulletin](https://dubium.ca/dubious-01.html) (wholly imaginary study)
+
+*Because you could be wrong.*
+
+Source: the approved Issue 002; the leaflet has been transcribed into web format.

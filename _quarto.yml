@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - "publications/**"
+    - "assets/**"
   render:
     - "*.qmd"
 website:
