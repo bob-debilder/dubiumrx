@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+website:
+  title: "Dubium Rx"
+  site-url: "https://dubiumrx.ca"
+  navbar:
+    background: light
+    left:
+      - text: Home
+        href: index.qmd
+      - text: "Corporate"
+        href: corporate.qmd
+      - text: "Monographs"
+        href: monographs.qmd
+    right:
+      - text: "Dubium Research"
+        href: "https://dubium.ca"
+  page-footer:
+    left: "Fictional pharmaceutical communications • No real medicines or medical advice."
+    right: "dubiumrx.ca"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: false
+    grid:
+      body-width: 900px
+execute:
+  freeze: auto

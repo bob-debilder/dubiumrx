@@ -1,0 +1,30 @@
+---
+title: "Dubium Rx"
+title-block-style: none
+pagetitle: "Dubium Rx | Fictional pharmaceutical communications"
+---
+
+::: {.masthead}
+# Dubium Rx
+
+Battling conviction, one drip at a time.
+:::
+
+The fictional pharmaceutical counterpart to Dubium Research.
+
+::: {.link-panel}
+::: {}
+## [Corporate communications](corporate.qmd)
+
+Company announcements and fictional institutional communications.
+:::
+::: {}
+## [Product monographs](monographs.qmd)
+
+The archive of satirical pharmaceutical documentation.
+:::
+:::
+
+::: {.satire-notice}
+**Satire.** Dubium Rx and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
+:::
