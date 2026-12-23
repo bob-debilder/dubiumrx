@@ -46,3 +46,11 @@ records. Do not publish drafts, private source material, or sensitive data.
 The starter build renders static Quarto Markdown. Before adding executable
 R or Python analysis, configure its runtime and dependencies in the workflow,
 or use appropriately verified frozen results.
+
+## Visitor counter
+
+The public footer displays the cumulative GoatCounter page-visit total for
+dubiumrx.ca. The dashboard at https://dubiumrx.goatcounter.com/ is restricted
+to logged-in account users. Visits are counted only on the live domain; local
+previews and archived copies do not contribute. The total is not a count of
+distinct people and can omit visits blocked by browsers or ad blockers.

@@ -23,9 +23,10 @@ website:
         href: "https://dubium.ca"
   page-footer:
     left: "Fictional pharmaceutical communications • No real medicines or medical advice."
-    right: "dubiumrx.ca"
+    right: 'dubiumrx.ca · <span class="visitor-count" title="Cumulative page visits">Page visits: <span id="site-visits">—</span></span>'
 format:
   html:
+    include-after-body: visitor-counter.html
     theme: cosmo
     css: styles.css
     toc: false
