@@ -1,0 +1,41 @@
+---
+title: "Dubium Pharmaceuticals™ announces Antewhinol™"
+subtitle: "Preemptive Whining Mitigation"
+date: 2026-12-26
+---
+
+::: {.satire-notice}
+**Satirical corporate announcement.** Antewhinol™ is entirely fictional. There is no medicine, real clinical trial, regulatory approval, or offer for sale.
+:::
+
+**PEACHLAND, British Columbia** — Dubium Pharmaceuticals™ today announced the conceptual development of Antewhinol™ (prequerulamide), an imaginary product designed to address the limitations of conventional post-onset whining management.
+
+*Why wait for the whining to start?*
+
+The company's new Preemptive Therapeutics programme marks a departure from the traditional practice of waiting for a complaint before attempting to reduce its frequency.
+
+Preliminary results from PWM-01, a computer simulation reported in [Dubium-0007](https://dubium.ca/Dubium-0007.html), indicate that artificially reducing the simulated rate of an event reduces the simulated rate of that event. The company considers this a promising development in the field of results specified in advance.
+
+The programme's research team identified a potentially important safety issue: if the intervention changes participants' propensity to complain, a reduction in adverse-event reports need not represent a reduction in adverse experiences. Consequently, the fictional product will remain under independent pharmacovigilance.
+
+The company has also declined to extend the product's conceptual indication to justified objections. Suppression of complaints about faults in the product would otherwise create an unusually favourable, albeit methodologically unhelpful, commercial feedback system.
+
+## Campaign copy
+
+### Why wait for the whining to start?
+
+Tomorrow's committee meeting.
+
+Next week's software update.
+
+The possibility of rain during your holidays.
+
+**Antewhinol™**
+
+Preemptive Whining Mitigation.
+
+*Conceptually promising. Clinically nonexistent.*
+
+[Read the fictional product monograph](antewhinol.qmd).
+
+Dubium Pharmaceuticals™ — *In Dubio, Cogita.*

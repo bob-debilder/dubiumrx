@@ -6,6 +6,15 @@ title: "Product monographs"
 All products described here are fictional. None is a real medication, clinical treatment or offer for sale.
 :::
 
+## [Antewhinol™](antewhinol.qmd)
+
+*Why wait for the whining to start?*
+
+A fictional product for Preemptive Whining Mitigation (PWM).
+
+- [Corporate launch announcement](antewhinol-launch.qmd)
+- [PWM-01 research paper (Dubium-0007)](https://dubium.ca/Dubium-0007.html)
+
 ## [Skepticillin™](skepticillin.qmd)
 
 *For the relief of premature epistemic closure.*

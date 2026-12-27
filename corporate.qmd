@@ -14,6 +14,10 @@ Dubium is a fictional pharmaceutical enterprise with a serious philosophical fou
 
 The Bulletin is an irregular publication of satirical pharmaceutical announcements, philosophical observations, and occasional retractions.
 
+### Antewhinol™ — 26 December 2026
+
+[Introducing Antewhinol™](antewhinol-launch.qmd) for Preemptive Whining Mitigation. [Product monograph](antewhinol.qmd).
+
 ### Skepticillin™ — Issue 002
 
 The approved second issue contains revised advertising, packaging concepts and a patient information leaflet.
