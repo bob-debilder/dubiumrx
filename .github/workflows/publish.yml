@@ -19,6 +19,8 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Render site
         run: quarto render
+      - name: Set published update timestamp
+        run: python3 scripts/stamp-published-update.py --previous-url https://dubiumrx.ca/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

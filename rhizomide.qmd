@@ -33,6 +33,11 @@ format:
 **Fictional product · Scientific and philosophical satire · Not a medication**
 :::
 
+::: {.content-visible when-format="html"}
+![Fictional Rhizomide™ packaging concept](assets/Rhizomide-packaging.png){fig-alt="Illustration of fictional Rhizomide packaging; not a real pharmaceutical product." width=100%}
+:::
+
+
 *For the symptomatic relief of deeply rooted convictions.*
 
 Rhizomide™ is an entirely imaginary conceptual preparation. It contains no pharmaceutical substance, has no physiological mechanism of action, and is not intended for ingestion, dispensing, prescription, or administration to humans, animals, or plants. No clinical trials have taken place. This document is a parody of a product monograph, not medical advice or regulatory documentation.

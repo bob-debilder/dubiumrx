@@ -8,6 +8,11 @@ toc: true
 **Fictional product / satire / not a medication.** Antewhinol™ and prequerulamide are invented, non-material pharmaceutical concepts. No substance exists, no real treatment is offered, and no medical advice or regulatory approval is implied.
 :::
 
+::: {.content-visible when-format="html"}
+![Fictional Antewhinol™ packaging concept](assets/Antewhinol-packaging.png){fig-alt="Illustration of fictional Antewhinol packaging; not a real pharmaceutical product." width=100%}
+:::
+
+
 ## Product monograph
 
 | Product characteristic | Fictional specification |

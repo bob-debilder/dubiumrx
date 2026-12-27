@@ -8,6 +8,11 @@ toc: true
 **Fictional product / satire / not a medication.** There are no real pharmaceutical ingredients. Do not ingest any substance. This is not medical advice.
 :::
 
+::: {.content-visible when-format="html"}
+![Fictional Skepticillin™ packaging concept](assets/Skepticillin-packaging.png){fig-alt="Illustration of fictional Skepticillin packaging; not a real pharmaceutical product." width=100%}
+:::
+
+
 *Clinically unproven. Philosophically promising.*
 
 ## Formulations

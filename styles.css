@@ -54,3 +54,12 @@ h1, h2, h3, h4, h5, h6, .title, .subtitle {
   align-items: center;
   font-weight: 600;
 }
+
+/* Menagerie publication timestamp, displayed on the landing page only. */
+.site-updated {
+  margin-top: 2rem;
+  color: var(--muted);
+  font-family: system-ui, sans-serif;
+  font-size: .8rem;
+  text-align: right;
+}

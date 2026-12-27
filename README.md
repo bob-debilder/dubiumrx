@@ -54,3 +54,15 @@ dubiumrx.ca. The dashboard at https://dubiumrx.goatcounter.com/ is restricted
 to logged-in account users. Visits are counted only on the live domain; local
 previews and archived copies do not contribute. The total is not a count of
 distinct people and can omit visits blocked by browsers or ad blockers.
+
+
+## Published update timestamp
+
+GitHub Actions stamps the rendered homepage immediately before uploading the
+GitHub Pages artifact. It compares the fingerprint of public source files and
+resources against the last deployed homepage. Changed source receives the
+current UTC timestamp; rebuilding identical inputs preserves the earlier
+timestamp. The initial installation stamps the first publication. If the
+prior homepage cannot be retrieved, the build stops rather than silently
+publishing an inaccurate timestamp. The source index carries a preview
+placeholder; no timestamp is committed.

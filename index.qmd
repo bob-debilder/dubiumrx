@@ -28,3 +28,7 @@ Consult the Antewhinol™, Skepticillin™, and Rhizomide™ product information
 ::: {.satire-notice}
 **Satire.** DubiumRx™ and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
 :::
+
+```{=html}
+<p id="site-updated" class="site-updated" data-content-sha256="">Updated on: pending publication</p>
+```
