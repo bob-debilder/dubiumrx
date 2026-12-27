@@ -3,6 +3,8 @@ pagetitle: "DubiumRx™ | Fictional pharmaceutical communications"
 ---
 
 ::: {.masthead}
+![](assets/dubium-pharmaceuticals-logo.png){width=420px fig-alt="Dubium Pharmaceuticals" fig-align="center"}
+
 # DubiumRx™
 
 Battling conviction, one drip at a time.
