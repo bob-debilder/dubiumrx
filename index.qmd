@@ -1,9 +1,11 @@
 ---
-pagetitle: "Dubium Rx | Fictional pharmaceutical communications"
+pagetitle: "DubiumRx™ | Fictional pharmaceutical communications"
 ---
 
 ::: {.masthead}
-# Dubium Rx
+![](assets/dubium-pharmaceuticals-logo.png){width=420px fig-alt="Dubium Pharmaceuticals" fig-align="center"}
+
+# DubiumRx™
 
 Battling conviction, one drip at a time.
 :::
@@ -14,15 +16,15 @@ The fictional pharmaceutical counterpart to Dubium Research.
 ::: {}
 ## [Corporate communications](corporate.qmd)
 
-Read the Antewhinol™ launch announcement, the original Skepticillin™ launch kit, Issue 002, and Grounds for Doubt.
+Read the Antewhinol™ launch announcement, the original Skepticillin™ launch kit, Issue 002, and Grounds for Doubt™.
 :::
 ::: {}
 ## [Product monographs](monographs.qmd)
 
-Consult product information for Antewhinol™ and Skepticillin™, including archived packaging and leaflets.
+Consult the Antewhinol™, Skepticillin™, and Rhizomide™ product information, packaging, and leaflets.
 :::
 :::
 
 ::: {.satire-notice}
-**Satire.** Dubium Rx and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
+**Satire.** DubiumRx™ and its fictional products are not a real pharmaceutical company or medicines. Nothing here constitutes medical advice or an offer for sale.
 :::
