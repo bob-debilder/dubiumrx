@@ -2,11 +2,13 @@ project:
   type: website
   output-dir: _site
   resources:
+    - favicon.ico
     - "publications/**"
     - "assets/**"
   render:
     - "*.qmd"
 website:
+  favicon: favicon.png
   title: "DubiumRx™"
   site-url: "https://dubiumrx.ca"
   navbar:
